@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vaibhav Kushwaha — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header & Navigation Bar -->
+    <header class="header">
+      <nav class="nav">
+        <a href="#top" class="brand" aria-label="Home">
+          <span class="last">VAIBHAV</span>
+        </a>
+        <button class="menu-btn" aria-label="Menu" onclick="toggleMenu()">
+          ☰
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#portfolio">Project</a>
+          <a href="#contact">Contact</a>
+          <a class="cta" href="#contact">Let's Talk</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="mobile-menu">
+        <a href="#about" onclick="toggleMenu(false)">About</a>
+        <a href="#project" onclick="toggleMenu(false)">Project</a>
+        <a href="#contact" onclick="toggleMenu(false)">Contact</a>
+        <a
+          class="cta"
+          href="#contact"
+          style="text-align: center"
+          onclick="toggleMenu(false)"
+          >Let's Talk</a
+        >
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="top" class="section">
+      <section class="hero" aria-label="Hero">
+        <div>
+          <div class="kicker">Fullstack Developer</div>
+          <h1>
+            Hi,<br />
+            I am <span style="color: var(--accent)">Vaibhav Kushwaha</span>
+          </h1>
+          <p class="subtitle">
+            I create full stack web applications with clean, responsive designs
+            and efficient, scalable backend solutions — turning ideas into
+            functional, user-friendly experiences.
+          </p>
+
+          <div class="actions">
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            <a href="VAIBHAV RESUME.pdf" class="btn btn-outline" download
+              >Download Resume</a
+            >
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait-plate" aria-hidden="true"></div>
+          <figure class="portrait">
+            <img
+              id="profile-img"
+              src="vaibhav2.png"
+              alt="Portrait of Vaibhav Kushwaha"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <h2>About</h2>
+      <div class="rule"></div>
+      <p>
+        I'm <strong>Vaibhav</strong>, a developer who loves crafting delightful
+        user interfaces and reliable backends. My focus areas are
+        <strong>React</strong>, <strong>Node.js</strong>, and accessible design
+        systems. I enjoy turning ideas into polished, production-ready
+        experiences.
+      </p>
+      <div class="pill-row">
+        <span class="pills"><b>C++</b></span>
+        <span class="pills"><b>Python</b></span>
+        <span class="pill">React</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">Express</span>
+        <span class="pill">MongoDB</span>
+        <span class="pill">WebRTC</span>
+        <span class="pill">Socket.IO</span>
+        <span class="pill">Material UI</span>
+        <span class="pill">Tailwind CSS</span>
+      </div>
+    </section>
+    <!-- services -->
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Frontend Development</h2>
+            <p>
+              Enthusiastic Frontend Developer eager to create responsive and
+              user-friendly web experiences.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-crop"></i>
+            <h2>Backend Development</h2>
+            <p>
+              Passionate Backend Developer building secure and scalable web
+              applications.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+
+          <div>
+            <i class="fa-brands fa-app-store-ios"></i>
+            <h2>Fullstack Development</h2>
+            <p>
+              Full Stack Developer crafting complete web solutions from UI to
+              database.
+            </p>
+            <a href="#">learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Updated Portfolio Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h1 class="sub-title">MY PROJECT</h1>
+        <div class="rule"></div>
+        <div class="grid">
+          <a
+            class="card"
+            href="https://loopmeet-video-call2.onrender.com"
+            aria-label="LoopMeet video call Web App"
+          >
+            <img src="./images/loopmeet.png" alt="LoopMeet screenshot" />
+            <span class="label">LoopMeet video call Web App</span>
+          </a>
+          <a
+            class="card"
+            href="https://streamify-2-eg4d.onrender.com"
+            aria-label="Learn Language With Friend"
+          >
+            <img src="./images/streamify.png" alt="Learn Language" />
+            <span class="label">Learn Language With Friend</span>
+          </a>
+        </div>
+        <a href="" class="btn">see more</a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <div id="contact" class="contact-section">
+      <div class="container">
+        <div class="row">
+          <!-- Left Section -->
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p>
+              <i class="fa-solid fa-paper-plane"></i>
+              kushwahavaibhav150@gmail.com
+            </p>
+            <p>
+              <i class="fa-solid fa-location-dot"></i> Bhopal (Madhya Pradesh)
+            </p>
+
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1Y65T8Bcm5/"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="https://x.com/Vaibhavkus23552"
+                ><i class="fa-brands fa-x-twitter"></i
+              ></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.linkedin.com/in/vaibhav-kushwaha-a08037297/"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Right Section -->
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="thanks">“Thanks for visiting my portfolio”</div>
+    </footer>
+
+    <script>
+      function toggleMenu(force) {
+        const menu = document.getElementById("mobileMenu");
+        if (typeof force === "boolean") {
+          menu.style.display = force ? "flex" : "none";
+          return;
+        }
+        menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+      }
+    </script>
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontents = document.getElementsByClassName("tab-contents");
+      function opentab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontent of tabcontents) {
+          tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+    </script>
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+      function openmenu() {
+        sidemenu.style.right = "0";
+      }
+      function closemenu() {
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+    <script>
+      const scriptURL =
+        "https://script.google.com/macros/s/AKfycbxTW-OH17IP8Egg7tI9bobRNZzdCBTs1WQmd9Ghe_ThTfQn1qs5rbyXTY6R4GW3YXgj/exec";
+      const form = document.forms["submit-to-google-sheet"];
+      const msg = document.getElementById("msg");
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        fetch(scriptURL, { method: "POST", body: new FormData(form) })
+          .then((response) => {
+            msg.innerHTML = "Message sent successfullly";
+            setTimeout(function () {
+              msg.innerHTML = "";
+            }, 5000);
+            form.reset();
+          })
+          .catch((error) => console.error("Error!", error.message));
+      });
+    </script>
+  </body>
+</html>
